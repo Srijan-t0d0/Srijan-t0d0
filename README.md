@@ -14,4 +14,4 @@ Full-stack and infrastructure engineer building AI products at HeaveCorp. Before
 
 TypeScript, Python, Go, SQL · React, Next.js, Hono, PostgreSQL, Redis · MCP, RAG, Playwright · AWS, Docker, Terraform, Cloudflare Workers
 
-[Portfolio](https://portfolio.bysrijan.com) · [LinkedIn](https://www.linkedin.com/in/srijan-930758313/) · [X](https://x.com/Srijan77180840)
+[Portfolio](https://portfolio.bysrijan.com) · [LinkedIn](https://www.linkedin.com/in/bysrijan/) · [X](https://x.com/Srijan77180840)
