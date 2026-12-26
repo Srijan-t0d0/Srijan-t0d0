@@ -2,8 +2,6 @@
 
 Full-stack and infrastructure engineer building AI products at HeaveCorp. Before that I was a founding engineer, then lead engineer, at Vubo, an AI video platform. I led a 7-person team there and integrated 45+ image and video models.
 
-These days I build environments and evaluations for AI agents.
-
 ### Projects
 
 - **[agent-envs](https://github.com/Srijan-t0d0/agent-envs)**: 3 RL environments (a helpdesk, a Slack-style workspace, an offline Linux desktop) where agents are graded on the final database or file state
