@@ -4,7 +4,7 @@ Full-stack and infrastructure engineer building AI products at HeaveCorp. Before
 
 ### Projects
 
-- **[agent-envs](https://github.com/Srijan-t0d0/agent-envs)**: 3 RL environments (a helpdesk, a Slack-style workspace, an offline Linux desktop) where agents are graded on the final database or file state
+- **[agent-envs](https://github.com/Srijan-t0d0/agent-envs)**: 4 RL environments (a helpdesk, a Slack-like workspace, a Gitea issue tracker, a Linux desktop) where agents are graded on what they actually changed, plus my own engine that runs them on Docker or Kubernetes
 - **[voice-agent](https://github.com/Srijan-t0d0/voice-agent)**: a realtime phone agent for small businesses, with code-checked CRM writes and its own evaluation harness
 - **[internet-mindmap](https://github.com/Srijan-t0d0/internet-mindmap)**: save any webpage, then ask your AI agent about it later
 - **[reddit-mcp](https://github.com/Srijan-t0d0/reddit-mcp)**: an MCP server that gives AI agents live Reddit access
